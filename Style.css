@@ -1,0 +1,274 @@
+header h1{
+	background-color: rgba(41, 39, 39, 0.8);
+	color: white;
+	text-align: center;
+	border-radius: 10px;
+	width: 30%;
+  margin: auto;
+  padding: 20px;
+}
+
+header p{
+	background-color: rgba(41, 39, 39, 0.8);
+	color: white;
+	text-align: center;
+	border-radius: 10px;
+	padding: 40px;
+	font-size: 20px;
+	margin-top: 5%;
+}
+
+body{
+	background-color: black;
+	font-size: 20px;
+}
+
+footer{
+	text-align: center;
+	background-color: #292727;
+	color: white;
+}
+
+footer a{
+	color: white;
+	text-decoration: none;
+	font-size: 24px;
+}
+
+footer a:hover{
+	text-decoration: underline;
+}
+
+main{
+	flex: 1;
+	display: flex;
+	flex-direction: row;
+}
+
+.homeHeaderTwo{
+	background-color: #292727;
+	color: white;
+	text-align: center;
+	border: 2px solid black;
+	border-radius: 10px;
+	padding: 40px;
+	grid-column: 1 / -1;
+}
+
+.form{
+	color: white;
+	margin: 0 auto;
+	margin-left: 31%;
+}
+
+.form div{
+	background-color: #292727;
+	border: 30px solid black;
+	border-radius: 50px;
+	padding: 30px;
+    
+}
+
+.slideshow-container {
+  position: relative;
+  width: 600px;
+  height: 400px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.slideshow-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: auto;
+  display: block;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  background-color: rgba(41, 39, 39, 0.8);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 20px;
+  transition: background-color 0.3s;
+}
+
+.arrow:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+.arrow.left {
+  left: 10px;
+}
+
+.arrow.right {
+  right: 10px;
+}
+
+.articleContainer{
+  	flex: 1;
+  	padding: 20px;
+	display: grid;
+  	grid-template-columns: 1fr 1fr;
+	background-color: black;
+	overflow: hidden;
+}
+.articleContainer article{
+	background-color: #292727;
+	color: white;
+	text-align: center;
+	border: 2px solid black;
+	border-radius: 10px;
+	padding: 40px;
+	transition: background-color 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+.articleContainer article:hover{
+	background-color: #661717;
+	transform: scale(1.05);
+}
+
+.articleContainer section{
+	background-color: #292727;
+	color: white;
+	text-align: left;
+	border: 2px solid black;
+	border-radius: 10px;
+	padding: 40px;
+	grid-column: 1 / -1;
+
+}
+
+.listSection{
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 40px;
+	list-style-type: decimal;
+	margin-left: 40px;
+	text-align: left;
+	padding-left: 20px;
+	font-size: 20px;
+	color: white;
+}
+.listSection a {
+	color: white;
+	text-decoration: none;
+}
+
+.listSection a:hover {
+	text-decoration: underline;
+}
+
+.NavContainer {
+	position: relative;
+	width: 100%;
+	height: auto;
+	display: flex;
+}
+
+.NavContainer .navBar {
+	display: flex;
+}
+
+.btn {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: white;
+	text-decoration: none;
+	position: relative;
+}
+
+.btn.active::before {
+    width: 100%;
+    background-color: #661717;
+}
+
+@media only screen and (min-width: 100px) {
+	main {
+		flex-direction: column;
+	}
+
+	.articleContainer {
+		grid-template-columns: 1fr;
+	}
+
+	.NavContainer .navBar {
+		flex-wrap: wrap;
+		justify-content: center;
+	}
+
+	.NavContainer .navBar a {
+		padding: 6px 10px;
+	}
+
+	.btn:hover {
+		background-color: #661717;
+	}
+}
+
+@media only screen and (min-width: 480px) {
+	.NavContainer .navBar {
+		padding: 5px;
+		gap: 5px;
+	}
+}
+
+@media only screen and (min-width: 1024px) {
+	main {
+		flex-direction: row;
+	}
+
+	.articleContainer {
+		grid-template-columns: 1fr 1fr;
+	}
+
+	.NavContainer {
+		height: auto;
+		width: 190px;
+	}
+
+	.NavContainer .navBar {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.NavContainer .navBar a {
+		flex: 1;
+		height: 60px;
+		text-align: center;
+	}
+
+	.btn {
+		transition: background-color 0.3s ease-in-out;
+		z-index: 0;
+	}
+
+	.btn::before {
+		content: "";
+		position: absolute;
+		left: 0;
+		top: 0;
+		height: 100%;
+		width: 10px;
+		background-color: #661717;
+		transition: width 0.8s ease-in-out;
+		z-index: -1;
+	}
+
+	.btn span {
+		position: relative;
+		z-index: 1;
+	}
+
+	.btn:hover::before {
+		width: 100%;
+	}
+}
+
+@media print{}
